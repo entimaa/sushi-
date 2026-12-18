@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Sushi Roll",
+    "slug": "sushi-roll",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0e0c0f",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sushiroll.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "نستخدم موقعك لتحديد عنوان توصيل الطلبيات.",
+        "NSPhotoLibraryUsageDescription": "لاختيار صور الأطباق من لوحة المطعم."
+      }
+    },
+    "android": {
+      "package": "com.sushiroll.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0e0c0f"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-font",
+      "expo-localization",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "نستخدم موقعك لتحديد عنوان توصيل الطلبيات."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "لاختيار صور الأطباق من لوحة المطعم."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#ff5a1f"
+        }
+      ],
+      "expo-audio",
+      "expo-status-bar",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "supportsRTL": true,
+      "forcesRTL": true,
+      "apiUrl": "http://192.168.1.25:4001",
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
